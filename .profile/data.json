@@ -1,5 +1,5 @@
 {
- "key": "dab048",
+ "key": "2f5079c9",
  "stars": 0,
  "contributions": 348,
  "repos": 18,
@@ -123,9 +123,13 @@
    {
     "c": 1,
     "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
     "today": true
    },
-   null,
    null,
    null,
    null
